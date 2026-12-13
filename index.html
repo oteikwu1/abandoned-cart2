@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="en" dir="ltr" xmlns="http://www.w3.org/1999/xhtml" xmlns:v="urn:schemas-microsoft-com:vml"
+    xmlns:o="urn:schemas-microsoft-com:office:office">
+
+<head>
+    <title>Nova - Your skincare essentials are waiting</title>
+
+    <!--[if !mso]><!-->
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <!--<![endif]-->
+
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <style type="text/css">
+        #outlook a {
+            padding: 0;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            -webkit-text-size-adjust: 100%;
+            -ms-text-size-adjust: 100%;
+        }
+
+        .wrapper {
+            max-width: 600px;
+            width: 100%;
+            background-color: #f2f2f2;
+            margin: 0 auto;
+            table-layout: fixed;
+            padding-bottom: 60px;
+        }
+
+        .container {
+            width: 100%;
+            background-color: #f2f2f2;
+            color: #3a3a3a;
+            font-family: 'Poppins', sans-serif;
+            margin: 0 auto;
+            border-spacing: 0;
+        }
+
+        table,
+        td {
+            border-collapse: collapse;
+            mso-table-lspace: 0pt;
+            mso-table-rspace: 0pt;
+            border-spacing: 0;
+        }
+
+        img {
+            border: 0;
+            height: auto;
+            line-height: 100%;
+            outline: none;
+            text-decoration: none;
+            -ms-interpolation-mode: bicubic;
+            display: block;
+        }
+
+        p {
+            margin: 0;
+        }
+
+        @media only screen and (max-width: 600px) {
+            .wrapper {
+                width: 100% !important;
+            }
+
+            .content-padding {
+                padding-left: 20px !important;
+                padding-right: 20px !important;
+            }
+
+            .cta-button {
+                width: 100% !important;
+                box-sizing: border-box;
+            }
+        }
+
+        @media (prefers-color-scheme: dark) {
+
+            body,
+            .wrapper,
+            .container {
+                background-color: #1a1a1a !important;
+                color: #f2f2f2 !important;
+            }
+        }
+    </style>
+
+    <!--[if mso]>
+    <noscript>
+    <xml>
+    <o:OfficeDocumentSettings>
+      <o:AllowPNG/>
+      <o:PixelsPerInch>96</o:PixelsPerInch>
+    </o:OfficeDocumentSettings>
+    </xml>
+    </noscript>
+    <![endif]-->
+
+</head>
+
+<body style="word-spacing:normal;">
+
+    <center class="wrapper" style="width:100%;">
+
+        <table class="container" width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation">
+
+            <!-- HERO IMAGE -->
+            <tr>
+                <td>
+                    <img src="https://res.cloudinary.com/qyksrgfe/image/upload/v1797142900/abandoned-cart_kmrl2f.png"
+                        alt="Nova skincare essentials" width="600" style="max-width:600px; width:100%; height:auto;">
+                </td>
+            </tr>
+
+            <!-- EMAIL CONTENT -->
+            <tr>
+                <td class="content-padding" style="padding:30px 30px 20px;">
+
+                    <table width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation">
+
+                        <tr>
+                            <td style="padding-bottom:20px;">
+                                <p style="font-size:16px; line-height:1.5;">
+                                    Hi {{ first_name|default:'there' }},
+                                </p>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td style="padding-bottom:0px;">
+                                <p style="font-size:15px; line-height:1.6;">
+                                Still thinking about your skincare favorites?
+                                Your Nova essentials are waiting to give your skin the love and care it deserves. Don't let your perfect skincare
+                                routine wait!
+                                Complete your order today and enjoy the benefits of healthy, glowing skin.
+                                </p>
+                            </td>
+                        </tr>
+
+                    </table>
+
+                </td>
+            </tr>
+
+            <!-- CTA BUTTON -->
+            <tr>
+                <td align="center" style="padding:20px 20px 20px;">
+
+                    <table border="0" cellpadding="0" cellspacing="0" role="presentation">
+
+                        <tr>
+                            <td align="center" bgcolor="#4F42B5" style="border-radius:6px;">
+
+                                <!--[if mso]>
+                            <v:roundrect
+                                xmlns:v="urn:schemas-microsoft-com:vml"
+                                xmlns:w="urn:schemas-microsoft-com:office:word"
+                                href="#"
+                                style="height:50px;v-text-anchor:middle;width:350px;"
+                                arcsize="10%"
+                                strokecolor="#4F42B5"
+                                fillcolor="#4F42B5">
+                                <w:anchorlock/>
+                                <center style="
+                                    color:#ffffff;
+                                    font-family:Helvetica,sans-serif;
+                                    font-size:16px;
+                                    font-weight:bold;
+                                    padding:0 20px;">
+                                    RETURN TO YOUR CHECKOUT
+                                </center>
+                            </v:roundrect>
+                            <![endif]-->
+                                <a href="{{ event.extra.checkout_url }}" class="cta-button" target="_blank" style="display:inline-block;
+                                background-color:#f2f2f2;
+                                color:#4f42b5;
+                                border:1px none;
+                                border-radius:6px;
+                                line-height:50px;
+                                width:300px;
+                                font-family:Helvetica,sans-serif;
+                                font-size:16px;
+                                font-weight:600;
+                                text-align:center;
+                                text-decoration:none;">
+                                    RETURN TO YOUR CHECKOUT
+                                </a>
+                                <!--<![endif]-->
+
+                            </td>
+                        </tr>
+
+                    </table>
+
+                </td>
+            </tr>
+
+            <!-- FOOTER -->
+            <tr>
+                <td>
+
+                    <table width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation" style="background-color:#0E1524;
+                    color:#ffffff;
+                    font-family:'Poppins',sans-serif;">
+
+                        <!-- SUPPORT MESSAGE -->
+                        <tr>
+                            <td style="padding:25px 3px 0px;">
+                                <p style="text-align:center;
+                                font-size:14px; line-height:1.6;
+                                color:#ffffff; font-size:16px; line-height:1.6;">
+                                    Want a little guidance? Reply and tell us
+                                    what you're looking for in your routine.
+                                </p>
+                            </td>
+                        </tr>
+
+                        <!-- SOCIAL HEADING -->
+                        <tr>
+                            <td align="center" style="padding:10px 0 15px;">
+                                <p style="font-size:15px;
+                                color:#ffffff;">
+                                    Follow Us On
+                                </p>
+                            </td>
+                        </tr>
+
+                        <!-- SOCIAL ICONS -->
+                        <tr>
+                            <td align="center" style="padding-bottom:25px;">
+
+                                <a href="#" style="display:inline-block;
+                                margin:0 6px;">
+                                    <img src="https://res.cloudinary.com/qyksrgfe/image/upload/v1790742756/x-white_aybwfy.png"
+                                        alt="Twitter" width="22" style="width:22px; height:auto;">
+                                </a>
+
+                                <a href="#" style="display:inline-block;
+                                margin:0 6px;">
+                                    <img src="https://res.cloudinary.com/qyksrgfe/image/upload/v1790742780/fb-white_hhkdjq.png"
+                                        alt="Facebook" width="26" style="width:26px; height:auto;">
+                                </a>
+
+                                <a href="#" style="display:inline-block;
+                                margin:0 6px;">
+                                    <img src="https://res.cloudinary.com/qyksrgfe/image/upload/v1790742727/ig-white_ayqyeh.png"
+                                        alt="Instagram" width="26" style="width:26px; height:auto;">
+                                </a>
+
+                                <a href="#" style="display:inline-block;
+                                margin:0 6px;">
+                                    <img src="https://res.cloudinary.com/qyksrgfe/image/upload/v1790742727/linkedin-white_ejyqi6.png"
+                                        alt="LinkedIn" width="26" style="width:26px; height:auto;">
+                                </a>
+
+                            </td>
+                        </tr>
+
+                        <!-- SUBSCRIPTION MESSAGE -->
+                        <tr>
+                            <td align="center" style="padding:0 20px 0px;">
+                                <p style="font-size:16px;
+                                line-height:1.6;
+                                color:#ffffff;">
+                                    You're receiving this because you signed
+                                    up for NOVA SKIN updates.
+                                </p>
+                            </td>
+                        </tr>
+
+                        <!-- PREFERENCES AND UNSUBSCRIBE -->
+                        <tr>
+                            <td align="center" style="padding:0 15px 20px;">
+
+                                <p style="font-size:14px;
+                                line-height:1.6; font-weight:bold;">
+
+                                    <a href="{% manage_preferences_link %}" style="color:#FFFFFF;
+                                    text-decoration:none;
+                                    padding-right:10px;">
+                                        Manage preferences
+                                    </a>
+
+                                    <a href="{% unsubscribe_link %}" style="color:#FFFFFF;
+                                    text-decoration:none;">
+                                        Unsubscribe
+                                    </a>
+
+                                </p>
+
+                            </td>
+                        </tr>
+
+                    </table>
+
+                </td>
+            </tr>
+
+        </table>
+
+    </center>
+
+</body>
+
+</html>
